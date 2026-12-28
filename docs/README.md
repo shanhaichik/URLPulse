@@ -12,4 +12,4 @@
 | Contribute or report an issue | [Contributing](../CONTRIBUTING.md) · [Security policy](../SECURITY.md) · [Code of conduct](../CODE_OF_CONDUCT.md) |
 | See what changed or prepare a source release | [Changelog](../CHANGELOG.en.md) · [Source release checklist](development/release-checklist.md) |
 
-Historical references in Russian include the [test coverage audit](audits/2026-11-23/TEST_COVERAGE.md), [performance audit](performance-audit-1.2.0.md), and [app icon provenance](app-icon.md).
+Historical references in Russian include the [test coverage audit](audits/2026-11-23/TEST_COVERAGE.md) and [app icon provenance](app-icon.md).
